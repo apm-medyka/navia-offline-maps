@@ -1,6 +1,58 @@
 {
-  "version": "2026-08-23",
-  "url": "https://github.com/apm-medyka/navia-offline-maps/releases/latest/download/zachodnia-polska.pmtiles",
-  "sizeBytes": 1729194974,
-  "sha256": "a4e3eef7b4d693070259a81492187c3ed12c9de34b8ca780b68eb0440887dda4"
+  "fragments": [
+    {
+      "id": "zachodnia-polska",
+      "name": "Zachodnia Polska (Lubuskie, Dolnoslaskie, Wielkopolskie)",
+      "version": "2026-08-23",
+      "url": "https://github.com/apm-medyka/navia-offline-maps/releases/latest/download/zachodnia-polska.pmtiles",
+      "sizeBytes": 1729194974,
+      "sha256": "a4e3eef7b4d693070259a81492187c3ed12c9de34b8ca780b68eb0440887dda4",
+      "bounds": [14.65, 50.00, 19.05, 53.75]
+    },
+    {
+      "id": "polnocna-polska",
+      "name": "Polnocna Polska (Zachodniopomorskie, Pomorskie, Kujawsko-Pomorskie, Warminsko-Mazurskie)",
+      "version": "2026-08-25",
+      "url": "https://github.com/apm-medyka/navia-offline-maps/releases/latest/download/polnocna-polska.pmtiles",
+      "sizeBytes": 1301817063,
+      "sha256": "008e799b11d88e28589986fc167aeae7f48b032d52d373d0019508a19bd362b2",
+      "bounds": [14.0, 52.5, 21.0, 55.0]
+    },
+    {
+      "id": "mazowieckie",
+      "name": "Mazowieckie (Warszawa)",
+      "version": "2026-08-25",
+      "url": "https://github.com/apm-medyka/navia-offline-maps/releases/latest/download/mazowieckie.pmtiles",
+      "sizeBytes": 1202197039,
+      "sha256": "f1ce4efcd040ef7ee34b79b26dbe18d85eb238241f2dc6463b43f82ec914429c",
+      "bounds": [18.5, 51.55, 23.2, 53.5]
+    },
+    {
+      "id": "lodzko-swietokrzyskie",
+      "name": "Lodzkie i Swietokrzyskie",
+      "version": "2026-08-25",
+      "url": "https://github.com/apm-medyka/navia-offline-maps/releases/latest/download/lodzko-swietokrzyskie.pmtiles",
+      "sizeBytes": 1343304240,
+      "sha256": "d91de2d7845b79c4b5c6a1ea1d3015ae746026310cf377a14a6a6b574aed43ff",
+      "bounds": [18.5, 50.0, 23.2, 51.75]
+    },
+    {
+      "id": "poludniowa-polska",
+      "name": "Poludniowa Polska (Slaskie, Opolskie, Malopolskie, Podkarpackie)",
+      "version": "2026-08-25",
+      "url": "https://github.com/apm-medyka/navia-offline-maps/releases/latest/download/poludniowa-polska.pmtiles",
+      "sizeBytes": 1885405702,
+      "sha256": "0868054d4e126a47b078bcb98bd19e92f38074791d5d49bb624c107ea24c303c",
+      "bounds": [16.5, 49.0, 23.2, 51.2]
+    },
+    {
+      "id": "wschodnia-polska",
+      "name": "Wschodnia Polska (Podlaskie, Lubelskie)",
+      "version": "2026-08-25",
+      "url": "https://github.com/apm-medyka/navia-offline-maps/releases/latest/download/wschodnia-polska.pmtiles",
+      "sizeBytes": 1209459893,
+      "sha256": "17d01137aa6ee1ce002ad2687b02ee90592561180edcca34e488fd46a1666779",
+      "bounds": [21.0, 50.5, 24.2, 54.5]
+    }
+  ]
 }
